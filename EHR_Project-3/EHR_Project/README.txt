@@ -1,21 +1,41 @@
-MEDICARE EHR PROJECT - WINDOWS SETUP
+Medicare24 – Electronic Health Record Management System
 
-1. Extract EHR_Project.zip.
-2. Open the extracted EHR_Project folder in File Explorer.
-3. Click the folder address bar, type powershell, and press Enter.
-4. Run these commands:
+Project Description
 
-   py -m venv .venv
-   .\.venv\Scripts\Activate.ps1
-   py -m pip install -r requirements.txt
-   py -m uvicorn main:app --reload
+Medicare24 is an Electronic Health Record (EHR) Management System developed to manage patient information, appointments, and medical records digitally.
 
-5. Open http://127.0.0.1:8000
-6. API documentation: http://127.0.0.1:8000/docs
+Features
 
-This project uses FastAPI and SQLite. The database file ehr.db is created automatically.
-The app.py Flask experiment is not used; start only main.py with Uvicorn.
+- Patient Management
+- Add and Edit Patient Details
+- Appointment Management
+- Medical Records Management
+- Dashboard
+- Settings
 
-IMPORTANT: This is an educational prototype. It has no authentication, authorization,
-encryption, audit trail, backup system, or compliance review. Do not enter real patient
-information. Use fictional/sample data only until appropriate safeguards are added.
+Technologies Used
+
+- Python
+- Flask
+- HTML
+- CSS
+- JavaScript
+- SQLite
+
+Project Structure
+
+- "main.py" – Main application
+- "static/" – CSS, JavaScript and images
+- "templates/" – HTML templates
+- "requirements.txt" – Project dependencies
+- "ehr.db" – Demo database
+
+Installation
+
+1. Clone the repository.
+2. Install dependencies using "pip install -r requirements.txt".
+3. Run the application using "python main.py".
+
+Purpose
+
+Developed as an internship project for learning and demonstrating EHR management.
